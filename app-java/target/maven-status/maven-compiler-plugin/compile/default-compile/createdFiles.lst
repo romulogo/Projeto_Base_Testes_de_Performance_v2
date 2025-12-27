@@ -1,0 +1,4 @@
+br\com\romulogo\api\HelloController.class
+br\com\romulogo\api\RootController.class
+br\com\romulogo\App.class
+br\com\romulogo\api\HealthController.class
